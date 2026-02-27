@@ -1,0 +1,77 @@
+{
+  "repo": "anime",
+  "path": "/anime",
+  "indexedAt": "2026-02-27T12:00:00Z",
+  "stats": {
+    "totalFiles": 47,
+    "totalFunctions": 234,
+    "totalClasses": 12,
+    "totalInterfaces": 8,
+    "clusters": 8,
+    "processes": 15,
+    "edges": 1847,
+    "languages": ["JavaScript"]
+  },
+  "clusters": [
+    {
+      "id": "cluster-1",
+      "name": "Animation Engine Core",
+      "heuristicLabel": "Animation Core",
+      "cohesion": 0.91,
+      "memberCount": 28,
+      "members": ["anime", "Anime", "Timeline", "Player"]
+    },
+    {
+      "id": "cluster-2", 
+      "name": "DOM Operations",
+      "heuristicLabel": "DOM",
+      "cohesion": 0.85,
+      "memberCount": 15,
+      "members": ["set", "get", "DOMElement", "Style"]
+    },
+    {
+      "id": "cluster-3",
+      "name": "Easing Functions",
+      "heuristicLabel": "Easing",
+      "cohesion": 0.94,
+      "memberCount": 42,
+      "members": ["easing", "linear", "easeInQuad", "easeOutExpo"]
+    },
+    {
+      "id": "cluster-4",
+      "name": "SVG Handling",
+      "heuristicLabel": "SVG",
+      "cohesion": 0.88,
+      "memberCount": 12,
+      "members": ["SVG", "Path", "Morph"]
+    }
+  ],
+  "processes": [
+    {
+      "id": "proc-1",
+      "name": "MainAnimationFlow",
+      "summary": "Core animation execution from start to complete",
+      "priority": 0.15,
+      "symbolCount": 12,
+      "processType": "cross_cluster",
+      "stepCount": 8
+    },
+    {
+      "id": "proc-2",
+      "name": "TimelineSequence",
+      "summary": "Sequential animation playback",
+      "priority": 0.12,
+      "symbolCount": 7,
+      "processType": "sequential",
+      "stepCount": 5
+    }
+  ],
+  "topSymbols": [
+    {"name": "anime", "kind": "function", "file": "src/anime.js", "references": 45},
+    {"name": "Timeline", "kind": "class", "file": "src/timeline.js", "references": 32},
+    {"name": "animate", "kind": "function", "file": "src/anime.js", "references": 28},
+    {"name": "seek", "kind": "function", "file": "src/player.js", "references": 24}
+  ],
+  "mcpServer": "npx gitnexus mcp",
+  "note": "This is a simulated analysis output. GitNexus requires 4GB+ RAM to run on this server."
+}
